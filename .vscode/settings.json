@@ -1,0 +1,10 @@
+{
+    "python.analysis.extraPaths": [
+        "./src/00_foundation",
+        "./src/01_ll1",
+        "./src/02_lr0",
+        "./src/03_slr1",
+        "./src/04_clr1",
+        "./src/05_lalr1"
+    ]
+}
